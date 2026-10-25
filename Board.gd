@@ -233,8 +233,8 @@ func shape_spawn():
 #	else:
 #		shape_index = get_random_shape()
 	
-	shape_index = get_random_shape()
-#	shape_current = shape_scene.instance()
+#	shape_index = get_random_shape()
+	shape_current = shape_scene.instance()
 	shape_current = shape_scenes[shape_index].instance()
 	
 	update_next_que()
